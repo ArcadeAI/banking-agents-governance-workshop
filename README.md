@@ -1,6 +1,6 @@
 # Deep Agents Loan Desk with Arcade
 
-> **AI Summit NYC, December 10 2026:** this is the Arcade + LangChain version of *Building & Governing Banking Agents: Who Is Your Agent Acting As?*, with LangChain Deep Agents and LangSmith. Start with the [run of show](./docs/nyc-90-minutes.md) and the [pre-work](./docs/pre-work.md). The `arcade-only` branch has the same workshop without LangChain.
+> **Two sessions in December 2026:** this is the Arcade + LangChain version of *Building & Governing Banking Agents*, with LangChain Deep Agents and LangSmith. It runs as a two-hour virtual workshop on December 9 ([run of show](./docs/virtual-2-hours.md)) and as a 90-minute session at AI Summit NYC on December 10 ([run of show](./docs/nyc-90-minutes.md)). Both use the same code and the same [pre-work](./docs/pre-work.md). The `arcade-only` branch has the same workshop without LangChain.
 >
 > **Attending the workshop?** Everything you do on the day is in the attendee portal at https://workshop.arcade.dev; the pages under [`docs/modules/`](./docs/modules/00-setup.md) only say which portal steps cover each block. The Quickstart below is for running the whole thing yourself, after the day.
 
@@ -86,7 +86,7 @@ The internals live in `docs/`, one page per question:
 
 - [`docs/nyc-90-minutes.md`](./docs/nyc-90-minutes.md): the 90-minute AI Summit NYC session: abstract, run of show, facilitator notes, instructor prep and open questions.
 - [`docs/virtual-2-hours.md`](./docs/virtual-2-hours.md): the two-hour virtual session on December 9 2026 with LangChain: run of show, what is different online, instructor prep and open questions.
-- [`docs/pre-work.md`](./docs/pre-work.md): what attendees install and sign up for before the day, so the 90 minutes fit.
+- [`docs/pre-work.md`](./docs/pre-work.md): what attendees install and sign up for before the day, so the session time goes to the workshop.
 - [`docs/architecture.md`](./docs/architecture.md): how the four control points work, the two OAuth hops and which mechanism answers each, and what lives where in the repo.
 - [`docs/configuration.md`](./docs/configuration.md): what `/health` reports, which Arcade project `setup-arcade` writes to, the port, rotating the session secret, and what `bun run reset` puts back and what it keeps.
 - [`docs/faq.md`](./docs/faq.md): why the limits live in hooks, why the Slack DM comes from Alice, why Bun, using another model, and what we measured against a real Arcade project.
