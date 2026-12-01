@@ -1,8 +1,6 @@
 # Connecting agents to business systems with just-in-time authorization
 
-**2:40 to 3:00pm ET (20 min). Shub.** Twenty minutes works only with the [pre-work](../pre-work.md) done.
-
-This block runs in the attendee portal at https://workshop.arcade.dev. Sign in there with your email and the workshop code from your welcome mail; the portal provisions your own Arcade project, identity, loan book and policy, and walks you through the steps below. This page says which portal steps the block covers; the timings are for the 90-minute AI Summit NYC session ([run of show](../nyc-90-minutes.md)).
+This block runs in the attendee portal at https://workshop.arcade.dev. Sign in there with your email and the workshop code from your welcome mail; the portal provisions your own Arcade project, identity, loan book and policy, and walks you through the steps below. This page says which portal steps the block covers; each session's timings and cuts are in its run of show: [AI Summit NYC, 90 minutes](../nyc-90-minutes.md) and [virtual, two hours](../virtual-2-hours.md).
 
 ## In the portal
 

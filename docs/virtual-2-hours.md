@@ -41,7 +41,7 @@ The clock times are the ones on the landing page. Who teaches each block is the 
 | 1:00 to 1:45 | 10:00 to 10:45 | Observing, evaluating, and taking agents to production with LangSmith | Sri | [04-observe](./modules/04-observe.md) |
 | 1:45 to 2:00 | 10:45 to 11:00 | Wrap-up and Q&A | All three | [05-wrap-up](./modules/05-wrap-up.md) |
 
-The module pages carry the AI Summit NYC timings and cuts. For this session the timings above apply, and the skill exercise and the evals and deploy items are in.
+The module pages carry no timings or cuts, so they read the same for both December sessions. For this session the skill exercise and the evals and deploy items are in.
 
 ## The schedule does not match the portal's order yet
 

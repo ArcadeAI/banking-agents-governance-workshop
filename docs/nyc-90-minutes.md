@@ -47,6 +47,7 @@ ODSC ran the same material in 240 minutes: setup 15, build 30, connect 45, break
 - **Show the end before the start.** In the welcome, run the $95K refusal and open `/panel` with its Access, Pre and Post lanes, so everyone knows where the 90 minutes go.
 - **Connect in 20 minutes needs pre-work.** ODSC gave it 45. Check at 2:40 who has an Arcade account and a project key, and send floor helpers to the rest first.
 - **Build, items 1 to 5 are the floor.** Item 6, the credit-memo skill, is cut. If port 2024 is busy, an old agent is running: `lsof -ti :2024 | xargs kill`. `ask.py` prints "Asking as <email>"; if it names someone else, rerun it with `--sign-in`.
+- **Observe is step 18, items 1 and 2 only.** Open the notebook and find the $95K refusal as a LangSmith trace, then match it to its row on `/panel` by the `[ref evt_…]` token at the end of the refusal. The dataset, the experiments (items 3 to 6) and the deploy (step 19) run on the instructor's screen, or after the day.
 - **Loan ids are per seat.** LN-2291 reads LN-1491 in seat 14.
 - **The approver.** Someone in the room plays the approver for the $95K escalation (TBD).
 - **Feedback QR before the session ends**, not after, then point people to booth #1022.
