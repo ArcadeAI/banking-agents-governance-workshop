@@ -65,12 +65,12 @@ Either way govern is what the audience came for. If the session runs late, take 
 
 ## Instructor prep
 
-- The portal room is "Building & Governing Banking Agents (virtual)", slug `banking-agents-virtual-2026-12-09`. It is a draft with enrollment closed.
+- The portal room is "Building & Governing Banking Agents (virtual)", slug `banking-agents-virtual-2026-12-09`. It is a draft with enrollment closed. Its repository is set to this one, and its pacing is set to two hours over all 20 steps, with steps 1 to 9 budgeted across the welcome and the 9:15 talk.
 - Decide how registrants get in: load the registration list from LangChain as the roster, or open enrollment so the join code is enough.
 - Model access for the room: one LangSmith LLM Gateway key from LangChain, as at ODSC. Set a spend cap and a key that expires the day after, and revoke it after.
 - The LangSmith workshop link for attendees' Managed Deep Agents access, from LangChain.
 - Send the pre-work mail with the join code and the LangSmith link.
-- Give LangChain's instructor access to test the portal.
+- LangChain's instructor has instructor access to this room and the AI Summit NYC room, to test the portal (done December 1 2026).
 - Dry run with both teams.
 
 ## Open questions
@@ -84,6 +84,6 @@ Either way govern is what the audience came for. If the session runs late, take 
 
 ## What is proven and what is not
 
-- **Run:** the portal room exists, as a draft with enrollment closed.
+- **Run:** the portal room exists, as a draft with enrollment closed. On December 1 2026 its repository was set to this one and its pacing to two hours, and LangChain's instructor was given access to it.
 - **Read:** the abstract and the schedule, from the landing page on November 25 2026. The portal's steps and their order, from the portal's code. That the instructor can open the portal part by part, from the same code. The registration count, the speakers and the two-hour length, from the shared Slack channel.
 - **Assumed, confirm in the dry run:** that the steps fit the blocks above. That a registrant with a LangSmith workshop link and the room's gateway key gets through "Check your access". That the room's Slack channels exist. Nobody has run this session's room start to finish yet.
